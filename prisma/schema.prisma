@@ -1,0 +1,106 @@
+// Suggested data model for Phases 1-3 (PostgreSQL). Install: npm i prisma @prisma/client
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  SUPER_ADMIN
+  UNIVERSITY_ADMIN
+  DEPT_ADMIN
+  FACULTY
+  PLACEMENT_CELL
+  ALUMNI
+  STUDENT
+}
+
+enum Status {
+  PENDING
+  ACTIVE
+  REJECTED
+}
+
+enum Visibility {
+  VERIFIED
+  DEPARTMENT
+  PRIVATE
+}
+
+enum OppType {
+  INTERNSHIP
+  FULL_TIME
+  PART_TIME
+  FREELANCE
+  STARTUP
+  REFERRAL
+  RESEARCH
+}
+
+model Department {
+  id            Int            @id @default(autoincrement())
+  name          String         @unique
+  profiles      Profile[]
+  announcements Announcement[]
+}
+
+model User {
+  id            String        @id @default(cuid())
+  email         String        @unique
+  passwordHash  String
+  role          Role          @default(STUDENT)
+  status        Status        @default(PENDING)
+  profile       Profile?
+  opportunities Opportunity[]
+}
+
+model Profile {
+  id          String     @id @default(cuid())
+  user        User       @relation(fields: [userId], references: [id])
+  userId      String     @unique
+  name        String
+  phone       String?
+  city        String?
+  photoUrl    String?
+  dept        Department @relation(fields: [deptId], references: [id])
+  deptId      Int
+  degree      String
+  enrolmentNo String     @unique
+  gradYear    Int
+  employment  String?
+  company     String?
+  designation String?
+  industry    String?
+  linkedin    String?
+  website     String?
+  willMentor  Boolean    @default(false)
+  willHire    Boolean    @default(false)
+  visibility  Visibility @default(VERIFIED)
+
+  @@index([deptId, gradYear])
+}
+
+model Opportunity {
+  id         String   @id @default(cuid())
+  type       OppType
+  title      String
+  org        String
+  location   String
+  description String
+  postedBy   User     @relation(fields: [postedById], references: [id])
+  postedById String
+  createdAt  DateTime @default(now())
+  approved   Boolean  @default(false)
+}
+
+model Announcement {
+  id        String      @id @default(cuid())
+  title     String
+  body      String
+  dept      Department? @relation(fields: [deptId], references: [id])
+  deptId    Int?
+  createdAt DateTime    @default(now())
+}

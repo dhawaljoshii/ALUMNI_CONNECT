@@ -1,0 +1,10 @@
+{
+  "/dashboard/page": "app/dashboard/page.js",
+  "/departments/page": "app/departments/page.js",
+  "/directory/page": "app/directory/page.js",
+  "/events/page": "app/events/page.js",
+  "/login/page": "app/login/page.js",
+  "/opportunities/page": "app/opportunities/page.js",
+  "/page": "app/page.js",
+  "/register/page": "app/register/page.js"
+}
