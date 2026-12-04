@@ -527,6 +527,8 @@ __turbopack_context__.s([
     ()=>deptCounts,
     "events",
     ()=>events,
+    "notableAlumni",
+    ()=>notableAlumni,
     "opportunities",
     ()=>opportunities,
     "stats",
@@ -782,6 +784,40 @@ const deptCounts = [
     {
         dept: "Physics",
         count: 640
+    }
+];
+const notableAlumni = [
+    {
+        id: "NA==",
+        name: "Mr. Sukhvinder Singh Sukhu",
+        designation: "Chief Minister of Himachal Pradesh",
+        description: "Sukhu was a prominent campaigner for the INC in the 2022 assembly elections in the state of Himachal Pradesh. The Himachal Pradesh Congress Committee appointed him Chief Minister on 10 December 2022; he was sworn in the next day, after the INC won the assembly elections.",
+        image: "/images/notable/sukhu.jpg",
+        officialUrl: "https://alumni.hpushimla.in/Alumni/ALM_NotableAlumni_Details.aspx?ID=NA%3d%3d"
+    },
+    {
+        id: "MTA=",
+        name: "Prof. S. P. Bansal",
+        designation: "Former Vice Chancellor, Central University of Himachal Pradesh, Dharamshala & Vice Chancellor, Himachal Pradesh University, Shimla",
+        description: "It is my pleasure to reach you through our webpage on Himachal Pradesh University web portal www.alumni.hpushimla.in. This association is the association of the Alumni, for Alumni and by Alumni. It offers us a window to connect with a worldwide network of HP Alumni who cherish their memories of time spent here, memories of their class fellows and their teachers who shaped their careers.",
+        image: "/images/notable/sp-bansal.jpg",
+        officialUrl: "https://alumni.hpushimla.in/Alumni/ALM_NotableAlumni_Details.aspx?ID=MTA%3d"
+    },
+    {
+        id: "NQ==",
+        name: "Sh. Anand Sharma",
+        designation: "Former Member of Parliament & Union Cabinet Minister",
+        description: "Anand Sharma is credited with playing a critical leadership role at the IXth WTO Ministerial Meeting in Bali in December, 2013.",
+        image: "/images/notable/anand-sharma.jpg",
+        officialUrl: "https://alumni.hpushimla.in/Alumni/ALM_NotableAlumni_Details.aspx?ID=NQ%3d%3d"
+    },
+    {
+        id: "MTE=",
+        name: "Prof. Mahavir Singh",
+        designation: "Hon'ble Vice Chancellor of Himachal Pradesh University",
+        description: "It is my privilege to welcome you to Himachal Pradesh University which has a picturesque campus spreading across an area of over 200 acres. The majestic buildings of the campus are complemented by rhododendron, silver oak, pine and deodar trees offering a salubrious climate and amiable atmosphere for higher studies and research. Himachal Pradesh University, situated at Summer Hill, a suburb of Shimla, is a leading teaching and research institution in the state of Himachal Pradesh.",
+        image: "/images/notable/mahavir-singh.jpg",
+        officialUrl: "https://alumni.hpushimla.in/Alumni/ALM_NotableAlumni_Details.aspx?ID=MTE%3d"
     }
 ];
 }),"[externals]/next/dist/shared/lib/no-fallback-error.external.js [external] (next/dist/shared/lib/no-fallback-error.external.js, cjs)",((__turbopack_context__, module, exports) => {

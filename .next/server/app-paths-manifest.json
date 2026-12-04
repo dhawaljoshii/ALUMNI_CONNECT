@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/register/route": "app/api/register/route.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/departments/page": "app/departments/page.js",
+  "/directory/page": "app/directory/page.js",
+  "/events/page": "app/events/page.js",
+  "/login/page": "app/login/page.js",
+  "/notable-alumni/page": "app/notable-alumni/page.js",
+  "/opportunities/page": "app/opportunities/page.js",
+  "/page": "app/page.js",
+  "/register/page": "app/register/page.js"
+}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import NotableAlumniSection from "@/components/NotableAlumniSection";
 import { announcements, events, opportunities, stats } from "@/lib/data";
 
 export default function Home() {
@@ -6,11 +7,16 @@ export default function Home() {
     <>
       <section className="hero">
         <div className="wrap">
+          <span className="hero-kicker">Himachal Pradesh University &middot; Summer Hill, Shimla</span>
           <h1>Connecting HPU’s past, present and future</h1>
-          <p>The official network for alumni of Himachal Pradesh University and UIT Shimla. Find fellow graduates, share opportunities and stay close to your department.</p>
+          <p>
+            The association of the Alumni, for Alumni and by Alumni. Find fellow graduates, explore
+            notable alumni, share opportunities, and stay close to your department at HPU &amp; UIT Shimla.
+          </p>
           <div className="cta">
             <Link href="/register" className="btn gold">Join as alumnus</Link>
             <Link href="/directory" className="btn ghost">Browse the directory</Link>
+            <Link href="/notable-alumni" className="btn crimson">Notable Alumni</Link>
           </div>
         </div>
       </section>
@@ -22,6 +28,14 @@ export default function Home() {
           <div className="stat"><b>{stats.companies.toLocaleString("en-IN")}</b><span>Organisations</span></div>
           <div className="stat"><b>{stats.mentors}</b><span>Alumni mentors</span></div>
         </div>
+
+        <section className="block" id="notable-alumni">
+          <div className="heading">
+            <h2>Notable Alumni</h2>
+            <Link href="/notable-alumni">View all</Link>
+          </div>
+          <NotableAlumniSection compact />
+        </section>
 
         <section className="block">
           <div className="heading"><h2>Announcements</h2></div>

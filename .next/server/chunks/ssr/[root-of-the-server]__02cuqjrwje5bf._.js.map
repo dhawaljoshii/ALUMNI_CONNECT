@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 38}, "map": {"version":3,"sources":["../../../../app/departments/page.tsx"],"sourcesContent":["import { alumni, departments } from \"@/lib/data\";\n\nexport default function Departments() {\n  return (\n    <>\n      <div className=\"page-head\"><div className=\"wrap\"><h1>Departments</h1><p>Every department has its own alumni community, announcements and events.</p></div></div>\n      <div className=\"wrap page\">\n        <div className=\"grid\">\n          {departments.map(d => (\n            <div className=\"card\" key={d}>\n              <h3>{d}</h3>\n              <p className=\"meta\">{alumni.filter(a => a.dept === d).length} alumni in the demo directory</p>\n            </div>\n          ))}\n        </div>\n      </div>\n    </>\n  );\n}\n"],"names":["Departments","className","map","d","filter","a","dept","length"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,wBAEe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,IAAA,EAAA,EAAA,QAAA,CAAA,WACE,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIC,UAAU,qBAAY,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIA,UAAU,iBAAO,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,UAAG,gBAAgB,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,UAAE,kFACxE,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,qBACb,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,gBACZ,EAAA,CAAW,CAACC,GAAG,CAACC,GACf,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIF,UAAU,iBACb,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,UAAIE,IACL,CAAA,EAAA,EAAA,IAAA,EAAC,IAAA,CAAEF,UAAU,iBAAQ,EAAA,CAAM,CAACG,MAAM,CAACC,GAAKA,EAAEC,IAAI,GAAKH,GAAGI,MAAM,CAAC,qCAFpCJ,UASvC"}},
+    {"offset": {"line": 0, "column": 677}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 684}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 828}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 834}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 861}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}
